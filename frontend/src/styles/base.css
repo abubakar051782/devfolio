@@ -1,0 +1,44 @@
+/* Colors, fonts and page defaults. Change the colors here to restyle DevFolio. */
+:root {
+  --ink: #111614;
+  --text: #3f4844;
+  --muted: #5f6a65;
+  --line: #dce2df;
+  --soft: #f3f6f4;
+  --white: #ffffff;
+  --mint: #b8f5d0;
+  --mint-soft: #e3fbec;
+  --green: #0a6a47;
+  --red: #b3261e;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(17 22 20 / 6%), 0 12px 32px rgb(17 22 20 / 9%);
+  font-family: 'Schibsted Grotesk Variable', 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; overflow-x: clip; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+h1, h2, h3 { color: var(--ink); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; }
+a { color: var(--green); text-underline-offset: 3px; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #1f9d6b; outline-offset: 2px; }
+
+.container { width: min(1240px, 100% - 48px); margin-inline: auto; }
+
+@media (max-width: 600px) {
+  .container { width: calc(100% - 32px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
